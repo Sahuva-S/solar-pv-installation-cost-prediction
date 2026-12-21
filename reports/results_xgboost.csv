@@ -1,0 +1,2 @@
+model,r2_log,mae_dollars,rmse_dollars,median_pct_error,train_seconds,n_train,n_test
+XGBoost,0.932,13957.4951,154590.6719,8.5578,19.4,148324,37081
