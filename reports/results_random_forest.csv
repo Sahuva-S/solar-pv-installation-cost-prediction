@@ -1,0 +1,2 @@
+model,r2_log,mae_dollars,rmse_dollars,median_pct_error,train_seconds,n_train,n_test
+Random Forest,0.9261,12200.0924,130007.5513,8.912,23.5,148324,37081
