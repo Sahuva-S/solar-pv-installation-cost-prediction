@@ -1,0 +1,2 @@
+model,r2_log,mae_dollars,rmse_dollars,median_pct_error,train_seconds,n_train,n_test
+Linear Regression (Ridge),0.8806,15496.156,147050.2954,13.8043,2.3,148324,37081
